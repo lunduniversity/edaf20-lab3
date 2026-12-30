@@ -1,0 +1,85 @@
+<!--
+  EDAF20 Database Technology
+  Lab 3 – Movie Booking System
+
+  File: index.html
+  Author: Alma Orucevic-Alagic
+  2026-11-10
+  Version: 1.0
+
+  Defines the structure of the web interface for user login,
+  movie and performance selection, ticket booking and viewing
+  existing reservations.
+
+  This file is provided and should not be modified.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kino • Movie bookings</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <div class="brand"><svg viewBox="0 0 42 32" width="39" height="30" aria-hidden="true">
+        <path fill="currentColor" d="M1 2h40v9a5 5 0 0 0 0 10v9H1v-9a5 5 0 0 0 0-10Z"/>
+        <path stroke="#122d2d" stroke-width="2.4" d="M28 3v26" stroke-dasharray="4 3"/>
+      </svg>Kino</div>
+      <span class="lab">EDAF20 &nbsp; / &nbsp; LAB 3</span>
+      <div class="profile" id="profile" hidden><span id="who"></span><button id="logout" type="button">Sign out</button></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="welcome" class="welcome">
+      <div class="poster" aria-hidden="true">
+        <span class="edition">KINO &nbsp; / &nbsp; FILM CLUB</span>
+        <div class="beam"></div><div class="reel"></div>
+        <div class="poster-title">Movie<br>night<span>.</span></div>
+        <div class="filmstrip"></div>
+      </div>
+      <form id="login">
+        <span class="eyebrow">MOVIE BOOKINGS</span>
+        <h1>Welcome to Kino</h1>
+        <p>Sign in to book a screening or view your tickets.</p>
+        <label for="user">User ID</label>
+        <input id="user" name="user" maxlength="64" required autocomplete="off" placeholder="Enter your user ID">
+        <small>Sample users &nbsp; <b>alice</b>, <b>bob</b> or <b>carol</b></small>
+        <button class="primary" type="submit">Sign in <span aria-hidden="true">→</span></button>
+        <p id="login-error" role="alert"></p>
+      </form>
+    </section>
+    <section id="booking" hidden>
+      <div class="intro"><h1>Book a ticket</h1><button type="button" class="link" id="refresh"><span aria-hidden="true">↻</span> Refresh</button></div>
+      <div class="columns">
+        <section class="panel movies">
+          <h2>Choose a movie</h2>
+          <div id="titles"></div>
+        </section>
+        <section class="panel ticket">
+          <h2>Choose a date</h2>
+          <div id="dates"></div>
+          <div class="details">
+            <div><small>Theater</small><strong id="venue">—</strong></div>
+            <div><small>Available seats</small><strong id="seats">—</strong></div>
+          </div>
+          <div class="stub"><button class="primary" id="buy" type="button">Book one ticket</button></div>
+        </section>
+      </div>
+      <p class="notice" id="notice" role="status" aria-live="polite"></p>
+      <section class="panel history">
+        <h2>My reservations <span id="total"></span></h2>
+        <p id="empty">You have no bookings yet.</p>
+        <table id="tickets">
+          <thead><tr><th>Booking</th><th>Movie</th><th>Date</th><th>Theater</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

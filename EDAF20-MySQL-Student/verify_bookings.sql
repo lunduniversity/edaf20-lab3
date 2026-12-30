@@ -1,0 +1,10 @@
+-- EDAF20 Database Technology
+-- Lab 3 – Movie Booking System
+--
+-- File: verify_bookings.sql
+--
+-- Contains SQL queries for verifying the correctness of ticket
+-- reservations and the consistency of the database after booking.
+--
+-- Write your own verification queries according to the
+-- instructions in Lab 3, assignment D7.

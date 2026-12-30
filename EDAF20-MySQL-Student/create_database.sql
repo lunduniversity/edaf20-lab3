@@ -1,0 +1,9 @@
+-- EDAF20 Database Technology
+-- Lab 3 – Movie Booking System
+--
+-- File: create_database.sql
+--
+-- Contains the SQL statements for creating the database schema,
+-- defining integrity constraints and inserting the initial test data.
+--
+-- Insert your SQL implementation from Lab 2 into this file.

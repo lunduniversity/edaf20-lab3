@@ -1,0 +1,11 @@
+# EDAF20 Database Technology
+# Lab 3 – Movie Booking System
+#
+# File: requirements.txt
+#  Author: Alma Orucevic-Alagic
+#  2026-11-10
+#  Version: 1.0
+#
+# Lists the external Python packages required to run
+# the application and connect to the database.
+mysql-connector-python>=8.0.33
